@@ -1,5 +1,11 @@
 ---
 isPublished: false
+seo:
+  title: NYC Architects | Tribeca Loft Renovations | BC-OA Architect | Luxury Loft
+    Renovation
+  description: Architects BC—OA design a distressed bronze feature cabinet at this
+    NYC Tribeca loft gut renovation.
+  image: 152_franklin_hero_web.jpg
 templateKey: project
 title: "152 Franklin Street "
 slug: tribeca-loft-1
