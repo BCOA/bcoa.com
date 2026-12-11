@@ -40,6 +40,7 @@ carouselImages:
     subtitle: Brooklyn
     title: Lift
 featuredProjects:
+  - project: Brooklyn Children’s Museum HVAC Upgrade
   - project: "McGuinness Boulevard "
   - project: Wakefield Library
   - project: 200 North 4th
