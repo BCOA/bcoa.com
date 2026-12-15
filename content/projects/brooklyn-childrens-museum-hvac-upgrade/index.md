@@ -16,7 +16,7 @@ categories:
   - Public
 heroImage:
   portraitImage: ""
-  image: kinetic-wall-in-the-wind.gif
+  image: kinetic_terrace_sunny_no_barriers.jpg
 headline: Disco Wall
 featured:
   isFeatured: true
