@@ -16,7 +16,7 @@ categories:
   - Public
 heroImage:
   portraitImage: ""
-  image: discowall_primary_2000px.jpg
+  image: kinetic-wall-in-the-wind.gif
 headline: Disco Wall
 featured:
   isFeatured: true
