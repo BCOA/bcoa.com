@@ -30,7 +30,7 @@ featured:
   featuredDescription: "Twelve steps become an open invitation: a new ramp, stair
     and public plaza bring every visitor in through the front door."
 previewImage:
-  image: wakefield_index_web.png
+  image: wakefield_hero_mobile.png
 infoObjects:
   titleInfoObject:
     title: DESCRIPTION
