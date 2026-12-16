@@ -15,7 +15,7 @@ redirects:
 categories:
   - Public
 heroImage:
-  portraitImage: ""
+  portraitImage: kinetic-wall-in-the-wind-vertical.gif
   image: kinetic-wall-in-the-wind-2-1-1-.gif
 headline: Disco Wall
 featured:
