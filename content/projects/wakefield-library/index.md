@@ -52,14 +52,14 @@ primaryImage:
 projectGallery:
   - type: image
     colWidth: "12"
-    image: 31_opt-01b-st-center-pdc-revised.png
+    image: 31_opt-01b-st-center-pdc-revised-cropped.png
     alt: NYC Architects | Public Architecture | BC-OA Architect | NYPL | NYC DDC |
       Department of Design and Construction
     caption: Rendered front elevation of the new ramp and plaza
   - type: image
-    colWidth: "10"
-    image: capture.jpg
-    offsetWidth: "0"
+    colWidth: "8"
+    image: wakefield-plan.png
+    offsetWidth: "4"
     caption: Project Plan
 ---
 NYPL Wakefield branch, a 1936 brick-and-limestone landmark in the northeast Bronx, puts its reading room 6'-8" above the sidewalk. For almost ninety years, the only civic access to the reading room has been a twelve-step stair. 
