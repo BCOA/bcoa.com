@@ -1,5 +1,5 @@
 ---
-isPublished: false
+isPublished: true
 seo:
   title: NYC Architects | Public Architecture | BC-OA Architect | NYPL | NYC DDC |
     Department of Design and Construction
