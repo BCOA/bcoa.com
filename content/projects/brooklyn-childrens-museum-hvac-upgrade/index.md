@@ -37,6 +37,8 @@ infoObjects:
     title: DESCRIPTION
     description: HVAC Replacement and Architectural Screen
   infoObject:
+    - title: Budget
+      description: $16m
     - title: STATUS
       description: Construction starting 2027
     - title: Structural Engineers
