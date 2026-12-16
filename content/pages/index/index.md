@@ -6,6 +6,11 @@ seo:
 templateKey: index
 title: Featured Projects
 carouselImages:
+  - alt: carousel image alt text
+    image: kinetic-wall-in-the-wind-2-1-1-.gif
+    portraitImage: kinetic-wall-in-the-wind-vertical.gif
+    project: Brooklyn Children’s Museum HVAC Upgrade
+    title: Disco Wall
   - alt: Carousel Image 8
     image: Wardroad_C1.jpg
     portraitImage: Wardroad_C_1500x2000.jpg
