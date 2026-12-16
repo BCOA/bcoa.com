@@ -1,5 +1,8 @@
 ---
 isPublished: false
+seo:
+  title: NYC Architects | Public Architecture | BC-OA Architect | NYPL | NYC DDC |
+    Department of Design and Construction
 templateKey: project
 title: Wakefield Library
 slug: wakefield-library
