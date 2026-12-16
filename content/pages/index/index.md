@@ -46,11 +46,11 @@ carouselImages:
     title: Lift
 featuredProjects:
   - project: Brooklyn Children’s Museum HVAC Upgrade
+  - project: Riverside Kiosk for Harlem Public
   - project: "McGuinness Boulevard "
   - project: Wakefield Library
   - project: 200 North 4th
   - project: Crosby Loft III
-  - project: Riverside Kiosk for Harlem Public
   - project: Micro Cabin
   - project: Stair-Well Housing
   - project: 740 Broadway Lobby
